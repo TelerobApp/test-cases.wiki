@@ -1,52 +1,41 @@
-### Título del caso de prueba:
-Inicio de sesión - Validaciones
+# Bienvenido a la Wiki de Telerob App
 
-### Descripción:
-Este caso de prueba verifica varias validaciones posibles durante el proceso de inicio de sesión en el sistema.
+¡Gracias por visitar nuestra Wiki! Aquí encontrarás información detallada sobre nuestro proyecto.
 
-### Precondiciones:
-El sistema web está en funcionamiento.
-El usuario tiene una cuenta válida.
+## Acerca de Telerob App
+Telerob App es un proyecto [agregar descripción en el futuro].
 
-### Pasos:
-1. **Navegación a la página de inicio de sesión:**
-   - Abrir el navegador web.
-   - Ingresar la URL del sistema.
-   - Verificar que se muestra la página de inicio de sesión.
+## Contenido
+- [Instalación](#instalación)
+- [Uso](#uso)
+- [Casos de Prueba](#casos-de-prueba)
+- [Contribución](#contribución)
+- [Licencia](#licencia)
 
-2. **Validación de campos obligatorios:**
-   - Dejar en blanco el campo de nombre de usuario.
-   - Dejar en blanco el campo de contraseña.
-   - Intentar iniciar sesión con campos en blanco.
+## Instalación
+En esta sección encontrarás instrucciones detalladas sobre cómo instalar [Nombre de tu Proyecto].
 
-3. **Validación de credenciales inválidas:**
-   - Ingresar un nombre de usuario válido y una contraseña incorrecta.
-   - Ingresar un nombre de usuario incorrecto y una contraseña válida.
-   - Ingresar credenciales incorrectas que no estén registradas en el sistema.
+## Uso
+Aquí encontrarás guías y tutoriales sobre cómo utilizar [Nombre de tu Proyecto].
 
-4. **Validación de longitud del nombre de usuario y la contraseña:**
-   - Ingresar un nombre de usuario con más caracteres de lo permitido.
-   - Ingresar una contraseña con menos caracteres de lo permitido.
-   - Ingresar una contraseña con más caracteres de lo permitido.
+## Casos de Prueba
+- [Inicio de sesión](#inicio-de-sesión)
 
-5. **Validación de formato de correo electrónico (si aplica):**
-   - Ingresar un correo electrónico sin el símbolo "@".
-   - Ingresar un correo electrónico sin el dominio (por ejemplo, "usuario@").
-   - Ingresar un correo electrónico con un formato inválido.
+### Inicio de Sesión
+Aquí se incluyen los casos de prueba relacionados con el inicio de sesión:
+1. **Validación de campos obligatorios**
+2. **Validación de credenciales inválidas**
+3. **Validación de longitud del nombre de usuario y la contraseña**
+4. **Validación de formato de correo electrónico (si aplica)**
+5. **Validación de comportamiento al hacer clic en "Iniciar sesión"**
 
-6. **Validación de comportamiento al hacer clic en "Iniciar sesión":**
-   - Hacer clic en "Iniciar sesión" sin ingresar datos en los campos.
-   - Hacer clic en "Iniciar sesión" después de ingresar datos válidos.
+## Contribución
+¡Nos encantaría que contribuyeras a nuestro proyecto! Consulta nuestra guía de contribución para obtener más detalles sobre cómo puedes ayudar.
 
-### Resultados esperados:
-- Se muestran mensajes de error apropiados para cada validación fallida.
-- El usuario es redirigido a la página principal del sistema después de un inicio de sesión exitoso.
+## Licencia
+Este proyecto está bajo la Licencia [Tipo de licencia]. Consulta el archivo [LICENSE.md](URL al archivo LICENSE.md) para obtener más detalles.
 
-### Datos de entrada (si es aplicable):
-- Nombre de usuario: [nombre de usuario válido]
-- Contraseña: [contraseña válida]
+## Contacto
+Si tienes alguna pregunta o comentario, no dudes en ponerte en contacto con nosotros en [correo electrónico o enlace a un formulario de contacto].
 
-### Resultados obtenidos (opcional):
-- Se muestran mensajes de error adecuados para las validaciones fallidas.
-- El usuario es redirigido correctamente a la página principal del sistema después de un inicio de sesión exitoso.
-
+¡Gracias por tu interés en nuestro proyecto!
